@@ -1,0 +1,6 @@
+aiohttp>=3.10
+aiortc>=1.15.0
+aioice>=0.10.2
+av>=16
+opencv-python-headless>=4.10
+numpy>=2.0
